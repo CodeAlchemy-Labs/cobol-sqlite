@@ -1,0 +1,28 @@
+# Ignore SQLite database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Ignore COBOL compiled binaries and intermediate files
+*.o
+*.so
+*.exe
+crud
+
+# Ignore logs
+*.log
+
+# Ignore temporary or backup files
+*~
+*.bak
+*.tmp
+*.swp
+
+# Ignore Docker artifacts
+.env
+.docker
+docker-compose.override.yml
+
+# Ignore system files
+.DS_Store
+Thumbs.db
